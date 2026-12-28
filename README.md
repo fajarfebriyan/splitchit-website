@@ -1,4 +1,4 @@
-# splitchit-web
+# splitchit-website
 
 Website Splitchit: landing page, kebijakan privasi, dan `app-ads.txt`. HTML statis tanpa build, dipasang di GitHub Pages dari branch `main` (root).
 
@@ -8,6 +8,6 @@ Website Splitchit: landing page, kebijakan privasi, dan `app-ads.txt`. HTML stat
 
 ## Masih kosong
 - `[LINK APP STORE]` di `index.html` (2 tombol): isi setelah app dibuat di App Store Connect.
-- Domain sendiri (seperti `rentzy.web.id`): tambahkan file `CNAME`, lalu ganti `https://fajarfebriyan.github.io/splitchit-web` di kedua HTML (canonical, og, JSON-LD).
+- Domain sendiri (seperti `rentzy.web.id`): tambahkan file `CNAME`, lalu ganti `https://fajarfebriyan.github.io/splitchit-website` di kedua HTML (canonical, og, JSON-LD).
 
 Teks kebijakan privasi masih draf: cocokkan dengan Data Safety (Play Console) dan label privasi App Store sebelum rilis.
